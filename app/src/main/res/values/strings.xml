@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OMR Grader</string>
+    <string name="camera_instruction">Fit the whole printed border of the answer sheet inside the frame, hold flat and steady, then tap the shutter.</string>
+    <string name="step_key">Step 1: Answer Key</string>
+    <string name="step_student">Step 2: Student Sheet</string>
+    <string name="btn_capture_key_camera">Capture Answer Key (Camera)</string>
+    <string name="btn_upload_key_gallery">Upload Answer Key (Gallery)</string>
+    <string name="btn_capture_student_camera">Capture Student Sheet (Camera)</string>
+    <string name="btn_upload_student_gallery">Upload Student Sheet (Gallery)</string>
+    <string name="btn_grade">Grade</string>
+    <string name="btn_settings">Sheet Settings</string>
+</resources>
